@@ -4,6 +4,12 @@ Ultra is a full-stack parent dashboard for discovering courses for children.
 
 The project was built as a Full Stack Developer Internship assignment to demonstrate frontend and backend development skills using React, Tailwind CSS, Node.js, Express, and SQLite.
 
+## Live Demo & Repository
+
+- **Live Application:** https://urja-talents-assignment-ihau.vercel.app/
+- **Backend API:** https://ultra-backend-796t.onrender.com
+- **GitHub Repository:** https://github.com/DMANOJKUMAR16/Urja-Talents-Assignment
+
 ## Features
 
 ### Authentication
@@ -172,8 +178,8 @@ This combines multiple filters and returns courses matching all specified condit
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
-cd ultra
+git clone https://github.com/DMANOJKUMAR16/Urja-Talents-Assignment.git
+cd Urja-Talents-Assignment
 ```
 
 ### 2. Start the Backend
